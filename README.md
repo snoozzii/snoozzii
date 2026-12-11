@@ -20,6 +20,10 @@ Rowan turns a pile of supplies into the camp’s first shelter, from stakes to r
 ![Camp Storage showing the Backpack and Village Storage grids side by side](images/camp-storage.png)
 *Camp Storage: move items between your backpack and village stock.*
 
-Embervale started in Python and Pygame. I’m bringing what worked into Godot and building out the world one playable update at a time.
+## Before Godot: Pygame at night
+
+![Torchlit Starter Camp at night in Pygame, with a campfire, a river crossing, and pixel hearts in the HUD](images/pygame-starter-camp-at-night.png)
+
+Before the move to Godot, Embervale was a Python game built with Pygame. At 10 p.m. in this older build (Pass 129), torches ring Starter Camp, the player warms up by the fire, and a wooden bridge crosses the river. Those pixel hearts in the top-left corner made the jump to Godot.
 
 Right now, I’m working on Sunlit Plains: giving landmarks room to breathe, making trails easier to follow at dusk, and testing layered pixel trees.
