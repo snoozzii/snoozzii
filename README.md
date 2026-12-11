@@ -4,7 +4,7 @@ I’m building **Embervale**, a top-down pixel survival game in Godot. You start
 
 ## Devlog 01: Building the First Shelter
 
-Rowan turns a pile of supplies into the camp’s first shelter. [Watch the 11-second in-game clip](devlog/embervale-first-shelter.mp4) to see it go from stakes to a roof.
+Rowan turns a pile of supplies into the camp’s first shelter, from stakes to roof. [Download the 11-second clip (MP4, 2.9 MB)](https://github.com/snoozzii/snoozzii/raw/refs/heads/main/devlog/embervale-first-shelter.mp4).
 
 *Work in progress. There’s no public build yet.*
 
